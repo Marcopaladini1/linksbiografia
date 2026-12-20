@@ -41,11 +41,11 @@
       "title": "DesignerBoost — Photoshop do básico ao avançado"
     },
     {
-      "type": "community",
-      "status": "LISTA DE ESPERA",
-      "platform": "COMUNIDADE",
-      "title": "Comunidade DesignerBoost — VIP"
-    }
+  "type": "academy",
+  "status": "INSCRIÇÕES ABERTAS",
+  "platform": "ACADEMIA",
+  "title": "Boost AI Academy — IA para Criativos"
+}
   ],
   "theme": {
   "brand": "ORBY LAB",
